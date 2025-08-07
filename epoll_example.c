@@ -12,6 +12,18 @@
 #define BUFFER_SIZE 1024
 #define PORT 8080
 
+//# 编译
+//gcc -o epoll_server epoll_example.c
+//
+//# 运行服务器
+//./epoll_server
+//
+//# 在另一个终端测试
+//telnet localhost 8080
+//# 或者
+//nc localhost 8080
+
+
 // 设置非阻塞模式
 int set_nonblocking(int fd) {
     int flags = fcntl(fd, F_GETFL, 0);
